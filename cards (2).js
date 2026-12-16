@@ -1,0 +1,26 @@
+window.LESSON = {
+  label: "Capítulo 1",
+  title: "Palabras interrogativas y adicionales",
+  cards: [
+    { es: "¿cómo?", en: "how?; what?", cat: "Las palabras interrogativas", pos: "word" },
+    { es: "¿dónde?", en: "where?", cat: "Las palabras interrogativas", pos: "word" },
+    { es: "¿qué?", en: "what?", cat: "Las palabras interrogativas", pos: "word" },
+    { es: "¿quién?", en: "who?", cat: "Las palabras interrogativas", pos: "word" },
+    { es: "la palabra", en: "word", cat: "Las palabras interrogativas", pos: "noun" },
+    { es: "sí", en: "yes", cat: "Palabras adicionales", pos: "word" },
+    { es: "no", en: "no", cat: "Palabras adicionales", pos: "word" },
+    { es: "hay", en: "there is/are", cat: "Palabras adicionales", pos: "word" },
+    { es: "no hay", en: "there is not / are not", cat: "Palabras adicionales", pos: "other" },
+    { es: "¿hay?", en: "is there / are there?", cat: "Palabras adicionales", pos: "word" },
+    { es: "hoy", en: "today", cat: "Palabras adicionales", pos: "word" },
+    { es: "mañana", en: "tomorrow", cat: "Palabras adicionales", pos: "word" },
+    { es: "y", en: "and", cat: "Palabras adicionales", pos: "word" },
+    { es: "o", en: "or", cat: "Palabras adicionales", pos: "word" },
+    { es: "a", en: "to; at (with time)", cat: "Palabras adicionales", pos: "word" },
+    { es: "de", en: "of; from; in (with time)", cat: "Palabras adicionales", pos: "word" },
+    { es: "en", en: "in; on; at", cat: "Palabras adicionales", pos: "word" },
+    { es: "muy", en: "very", cat: "Palabras adicionales", pos: "word" },
+    { es: "pero", en: "but", cat: "Palabras adicionales", pos: "word" },
+    { es: "también", en: "also", cat: "Palabras adicionales", pos: "word" },
+  ]
+};

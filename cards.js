@@ -1,0 +1,28 @@
+window.LESSON = {
+  label: "Capítulo 1",
+  title: "¿Cómo es usted?, los gustos y la hora",
+  cards: [
+    { es: "ser", en: "to be", cat: "¿Cómo es usted?", pos: "verb" },
+    { es: "soy", en: "I am", cat: "¿Cómo es usted?", pos: "verb" },
+    { es: "eres", en: "you are (informal)", cat: "¿Cómo es usted?", pos: "verb" },
+    { es: "es", en: "you are (formal); he/she/it is", cat: "¿Cómo es usted?", pos: "verb" },
+    { es: "¿Cómo es usted?", en: "What are you like?", cat: "¿Cómo es usted?", pos: "other" },
+    { es: "¿Te gusta…?", en: "Do you like…? (informal)", cat: "Los gustos y preferencias", pos: "other" },
+    { es: "¿(A usted) Le gusta…?", en: "Do you like…? (formal)", cat: "Los gustos y preferencias", pos: "other" },
+    { es: "(Sí,) Me gusta…", en: "(Yes,) I like…", cat: "Los gustos y preferencias", pos: "other" },
+    { es: "(No,) No me gusta…", en: "(No,) I don't like…", cat: "Los gustos y preferencias", pos: "other" },
+    { es: "los gustos", en: "likes", cat: "Los gustos y preferencias", pos: "noun" },
+    { es: "¿Qué hora es?", en: "What time is it?", cat: "¿Qué hora es?", pos: "other" },
+    { es: "es la…", en: "it's… (with one o'clock)", cat: "¿Qué hora es?", pos: "other" },
+    { es: "son las…", en: "it's… (with two o'clock and later)", cat: "¿Qué hora es?", pos: "other" },
+    { es: "y cuarto (quince)", en: "quarter past", cat: "¿Qué hora es?", pos: "other" },
+    { es: "menos cuarto (quince)", en: "quarter to", cat: "¿Qué hora es?", pos: "other" },
+    { es: "y media (treinta)", en: "half past; -thirty", cat: "¿Qué hora es?", pos: "other" },
+    { es: "en punto", en: "exactly; on the dot", cat: "¿Qué hora es?", pos: "other" },
+    { es: "de la mañana", en: "in the morning; a.m.", cat: "¿Qué hora es?", pos: "other" },
+    { es: "de la tarde", en: "in the afternoon; p.m.", cat: "¿Qué hora es?", pos: "other" },
+    { es: "de la noche", en: "in the evening; at night; p.m.", cat: "¿Qué hora es?", pos: "other" },
+    { es: "¿a qué hora…?", en: "at what time…?", cat: "¿Qué hora es?", pos: "other" },
+    { es: "a la(s)…", en: "at… (with a time)", cat: "¿Qué hora es?", pos: "other" },
+  ]
+};
