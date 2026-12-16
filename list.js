@@ -23,5 +23,35 @@ window.DECKS = [
     "label": "Capítulo 1",
     "title": "Palabras interrogativas y adicionales",
     "count": 20
+  },
+  {
+    "id": "2a",
+    "label": "Capítulo 2",
+    "title": "Las personas y los lugares",
+    "count": 25
+  },
+  {
+    "id": "2b",
+    "label": "Capítulo 2",
+    "title": "Los objetos y otros sustantivos",
+    "count": 24
+  },
+  {
+    "id": "2c",
+    "label": "Capítulo 2",
+    "title": "Las materias y las lenguas",
+    "count": 25
+  },
+  {
+    "id": "2d",
+    "label": "Capítulo 2",
+    "title": "¿Cuándo?, pronombres y otras palabras",
+    "count": 35
+  },
+  {
+    "id": "2v",
+    "label": "Capítulo 2",
+    "title": "Los verbos",
+    "count": 20
   }
 ];

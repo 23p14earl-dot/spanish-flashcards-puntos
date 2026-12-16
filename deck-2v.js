@@ -1,0 +1,27 @@
+window.LESSON = {
+  label: "Capítulo 2",
+  title: "Los verbos",
+  tense: "Present tense",
+  cards: [
+    { es: "bailar", en: "to dance", cat: "Los verbos", pos: "verb", forms: ["bailo", "bailas", "baila", "bailamos", "bailan"] },
+    { es: "buscar", en: "to look for", cat: "Los verbos", pos: "verb", forms: ["busco", "buscas", "busca", "buscamos", "buscan"] },
+    { es: "cantar", en: "to sing", cat: "Los verbos", pos: "verb", forms: ["canto", "cantas", "canta", "cantamos", "cantan"] },
+    { es: "comprar", en: "to buy", cat: "Los verbos", pos: "verb", forms: ["compro", "compras", "compra", "compramos", "compran"] },
+    { es: "desear", en: "to want", cat: "Los verbos", pos: "verb", forms: ["deseo", "deseas", "desea", "deseamos", "desean"] },
+    { es: "enseñar", en: "to teach", cat: "Los verbos", pos: "verb", forms: ["enseño", "enseñas", "enseña", "enseñamos", "enseñan"] },
+    { es: "escuchar", en: "to listen (to)", cat: "Los verbos", pos: "verb", forms: ["escucho", "escuchas", "escucha", "escuchamos", "escuchan"] },
+    { es: "estar", en: "to be", cat: "Los verbos", pos: "verb", forms: ["estoy", "estás", "está", "estamos", "están"] },
+    { es: "estudiar", en: "to study", cat: "Los verbos", pos: "verb", forms: ["estudio", "estudias", "estudia", "estudiamos", "estudian"] },
+    { es: "hablar", en: "to speak; to talk", cat: "Los verbos", pos: "verb", forms: ["hablo", "hablas", "habla", "hablamos", "hablan"] },
+    { es: "hablar por teléfono", en: "to talk on the phone", cat: "Los verbos", pos: "verb", forms: ["hablo", "hablas", "habla", "hablamos", "hablan"] },
+    { es: "mandar un mensaje (de texto)", en: "to (send a) text", cat: "Los verbos", pos: "verb", forms: ["mando", "mandas", "manda", "mandamos", "mandan"] },
+    { es: "necesitar", en: "to need", cat: "Los verbos", pos: "verb", forms: ["necesito", "necesitas", "necesita", "necesitamos", "necesitan"] },
+    { es: "pagar", en: "to pay (for)", cat: "Los verbos", pos: "verb", forms: ["pago", "pagas", "paga", "pagamos", "pagan"] },
+    { es: "practicar", en: "to practice", cat: "Los verbos", pos: "verb", forms: ["practico", "practicas", "practica", "practicamos", "practican"] },
+    { es: "regresar", en: "to return (to a place)", cat: "Los verbos", pos: "verb", forms: ["regreso", "regresas", "regresa", "regresamos", "regresan"] },
+    { es: "regresar a casa", en: "to go home", cat: "Los verbos", pos: "verb", forms: ["regreso", "regresas", "regresa", "regresamos", "regresan"] },
+    { es: "tocar", en: "to play (a musical instrument)", cat: "Los verbos", pos: "verb", forms: ["toco", "tocas", "toca", "tocamos", "tocan"] },
+    { es: "tomar", en: "to take; to drink", cat: "Los verbos", pos: "verb", forms: ["tomo", "tomas", "toma", "tomamos", "toman"] },
+    { es: "trabajar", en: "to work", cat: "Los verbos", pos: "verb", forms: ["trabajo", "trabajas", "trabaja", "trabajamos", "trabajan"] },
+  ]
+};

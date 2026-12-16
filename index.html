@@ -30,6 +30,12 @@ select{border:1px solid #5f8572;border-radius:10px;padding:11px 9px;font:inherit
 .flip{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:transparent;color:#145a43;border:0;padding:17px 16px 14px;flex:1;min-height:155px;width:100%;font-family:inherit;cursor:pointer;touch-action:pan-y}
 .flip:focus-visible,.navbutton:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #145a43;outline-offset:3px;box-shadow:0 0 0 3px #ffffff}
 .prompt{font-size:clamp(24px,6vw,34px);line-height:1.25;text-align:center;font-weight:700;overflow-wrap:anywhere}
+.forms{display:grid;grid-template-columns:auto auto;gap:5px 16px;justify-content:center;font-size:19px;line-height:1.35;text-align:left}
+.forms[hidden]{display:none}
+.forms .tense{grid-column:1/-1;text-align:center;font-size:13px;font-weight:700;color:#446454}
+.forms .who{color:#446454;font-size:16px;align-self:center;text-align:right}
+.forms .form{font-weight:700;color:#124c36}
+.study-card.has-forms{min-height:430px}
 .hint{background:#e4f0e8;color:#12503a;border:1px solid #b9d7c5;border-radius:9px;padding:9px 18px;font-size:15px;font-weight:700}
 .flip.revealed{background:#eef7f1}
 .card-actions{background:#fff;padding:11px 14px;border-top:1px solid #d7e7db}
@@ -68,7 +74,7 @@ select{border:1px solid #5f8572;border-radius:10px;padding:11px 9px;font:inherit
 <div class="progress"><div class="bar" id="bar"></div></div>
 <div class="study-card" id="card">
  <div class="card-top"><span class="card-kind" id="card-kind"></span></div>
- <button type="button" class="flip" id="flip"><span class="prompt" id="prompt" lang="es"></span><span class="hint" id="hint">Reveal answer</span></button>
+ <button type="button" class="flip" id="flip"><span class="prompt" id="prompt" lang="es"></span><span class="forms" id="forms" hidden></span><span class="hint" id="hint">Reveal answer</span></button>
  <div class="card-actions"><p class="tip">Swipe left or right, or use Next / Previous</p></div>
 </div>
 <div class="navigation"><button type="button" id="prev" class="navbutton">← Previous</button><button type="button" id="next" class="navbutton primary">Next →</button></div>
@@ -82,7 +88,7 @@ select{border:1px solid #5f8572;border-radius:10px;padding:11px 9px;font:inherit
 </section>
 </main>
 <script>
-/* One page serves every deck. The address chooses the deck:  .../?deck=3a  loads  decks/3a/cards.js
+/* One page serves every deck. The address chooses the deck:  .../?deck=3a  loads  deck-3a.js
    With no ?deck= in the address, the student is sent to the list of chapters. */
 const $=id=>document.getElementById(id);
 const wanted=new URLSearchParams(location.search).get('deck');
@@ -94,6 +100,10 @@ const SIDES={
  verbs:[{field:'verb',label:'Verb and person',lang:'es'},{field:'form',label:'Verb form',lang:'es'}]
 };
 let sides=SIDES.vocab;
+/* A verb card carries  forms: [yo, tú, él, nosotros, ellos].  They appear on the back, whichever direction is chosen.
+   The deck's  tense: "Present tense"  is the heading above them. */
+const PERSONS=['yo','tú','él/ella/Ud.','nosotros/as','ellos/ellas/Uds.'];
+let tense='';
 let cards=[];
 const state={list:[],index:0,shown:false};
 const direction=$('direction'),category=$('category');
@@ -104,6 +114,7 @@ function start(){
  if(!L||!Array.isArray(L.cards)||!L.cards.length){fail();return;}
  cards=L.cards;
  sides=SIDES[L.type]||SIDES.vocab;
+ tense=L.tense||'';
  [[0,1],[1,0]].forEach(([a,b])=>{const o=document.createElement('option');o.value=a;o.textContent=`${sides[a].label} → ${sides[b].label}`;direction.appendChild(o);});
  document.title=`${L.label} Flashcards: ${L.title}`;
  $('kicker').textContent=`${L.label} · Flashcards`;
@@ -131,6 +142,13 @@ function showSide(){
  prompt.textContent=item[side.field];
  prompt.lang=side.lang;
  $('card-kind').textContent=side.label;
+ $('card').classList.toggle('has-forms',!!item.forms);
+ const box=$('forms');box.textContent='';box.hidden=!(state.shown&&item.forms);
+ if(!box.hidden){
+  const add=(cls,text,lang)=>{const s=document.createElement('span');s.className=cls;s.lang=lang;s.textContent=text;box.append(s,' ');};
+  if(tense)add('tense',tense,'en');
+  item.forms.forEach((f,i)=>{add('who',PERSONS[i],'es');add('form',f,'es');});
+ }
  hint.textContent=state.shown?'Show front':'Reveal answer';
  flip.classList.toggle('revealed',state.shown);
 }
@@ -149,6 +167,8 @@ function reveal(){
  state.shown=!state.shown;
  showSide();
  announce(state.shown?'Answer: ':'Card front: ',prompt.textContent,prompt.lang);
+ const forms=state.list[state.index].forms;
+ if(state.shown&&forms){const sp=document.createElement('span');sp.lang='es';sp.textContent='. '+forms.map((f,i)=>PERSONS[i]+' '+f).join(', ');$('status').appendChild(sp);}
 }
 function announce(lead,text,lang){
  const s=$('status');s.textContent=lead;
@@ -180,7 +200,7 @@ if(wanted===null){location.replace('chapters.html');}
 else if(!deckId){fail();}
 else{
  const loader=document.createElement('script');
- loader.src=`decks/${deckId}/cards.js`;loader.onload=start;loader.onerror=fail;
+ loader.src=`deck-${deckId}.js`;loader.onload=start;loader.onerror=fail;
  document.head.appendChild(loader);
 }
 </script>
