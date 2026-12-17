@@ -1,0 +1,27 @@
+window.LESSON = {
+  label: "Capítulo 3",
+  title: "Palabras adicionales",
+  cards: [
+    { es: "además", en: "besides", cat: "Palabras adicionales", pos: "word" },
+    { es: "¿de quién?", en: "whose?", cat: "Palabras adicionales", pos: "other" },
+    { es: "del (de + el)", en: "of the, from the", cat: "Palabras adicionales", pos: "other" },
+    { es: "e", en: "and (before words beginning with the sound i-)", cat: "Palabras adicionales", pos: "word" },
+    { es: "estar de acuerdo", en: "to agree", cat: "Palabras adicionales", pos: "other" },
+    { es: "no estar de acuerdo", en: "to disagree", cat: "Palabras adicionales", pos: "other" },
+    { es: "esto", en: "this (neuter)", cat: "Palabras adicionales", pos: "word" },
+    { es: "para", en: "(intended) for", cat: "Palabras adicionales", pos: "word" },
+    { es: "para + inf.", en: "in order to (do something)", cat: "Palabras adicionales", pos: "other" },
+    { es: "por eso", en: "for that reason", cat: "Palabras adicionales", pos: "other" },
+    { es: "¿por qué?", en: "why?", cat: "Palabras adicionales", pos: "other" },
+    { es: "porque", en: "because", cat: "Palabras adicionales", pos: "word" },
+    { es: "que", en: "that, which; who", cat: "Palabras adicionales", pos: "word" },
+    { es: "según", en: "according to", cat: "Palabras adicionales", pos: "word" },
+    { es: "tener… años (tengo, tienes, tiene)", en: "to be… years old", cat: "Palabras adicionales", pos: "other" },
+    { es: "u", en: "or (before words beginning with the sound o-)", cat: "Palabras adicionales", pos: "word" },
+    { es: "aprender a + inf.", en: "to learn how to (do something)", cat: "Expresiones con verbos", pos: "other" },
+    { es: "asistir (a)", en: "to attend, go to (a class, a function)", cat: "Expresiones con verbos", pos: "other" },
+    { es: "creer (en)", en: "to think; to believe (in)", cat: "Expresiones con verbos", pos: "other" },
+    { es: "deber + inf.", en: "should, must, ought to (do something)", cat: "Expresiones con verbos", pos: "other" },
+    { es: "mirar la tele(visión)", en: "to watch television", cat: "Expresiones con verbos", pos: "other" },
+  ]
+};

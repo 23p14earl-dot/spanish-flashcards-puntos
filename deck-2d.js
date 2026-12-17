@@ -36,9 +36,5 @@ window.LESSON = {
     { es: "hablar por teléfono", en: "to talk on the phone", cat: "Expresiones con verbos", pos: "other" },
     { es: "mandar un mensaje (de texto)", en: "to (send a) text", cat: "Expresiones con verbos", pos: "other" },
     { es: "regresar a casa", en: "to go home", cat: "Expresiones con verbos", pos: "other" },
-    { es: "¿cómo?", en: "how?; what?", cat: "Repaso", pos: "word" },
-    { es: "¿(de) dónde?", en: "(from) where?", cat: "Repaso", pos: "other" },
-    { es: "¿qué?", en: "what?", cat: "Repaso", pos: "word" },
-    { es: "¿quién?", en: "who?", cat: "Repaso", pos: "word" },
   ]
 };

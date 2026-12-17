@@ -26,6 +26,5 @@ window.LESSON = {
     { es: "el apartamento", en: "apartment", cat: "Los lugares", pos: "noun" },
     { es: "la cafetería", en: "cafeteria", cat: "Los lugares", pos: "noun" },
     { es: "la oficina", en: "office", cat: "Los lugares", pos: "noun" },
-    { es: "el/la profesor(a)", en: "professor", cat: "Repaso", pos: "noun" },
   ]
 };

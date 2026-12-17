@@ -1,0 +1,25 @@
+window.LESSON = {
+  label: "Capítulo 3",
+  title: "Otros sustantivos y ¿con qué frecuencia?",
+  cards: [
+    { es: "la carta", en: "letter", cat: "Otros sustantivos", pos: "noun" },
+    { es: "la casa", en: "house, home", cat: "Otros sustantivos", pos: "noun" },
+    { es: "la ciudad", en: "city", cat: "Otros sustantivos", pos: "noun" },
+    { es: "el coche", en: "car", cat: "Otros sustantivos", pos: "noun" },
+    { es: "el estado", en: "state", cat: "Otros sustantivos", pos: "noun" },
+    { es: "el/la médico/a", en: "(medical) doctor", cat: "Otros sustantivos", pos: "noun" },
+    { es: "el mundo", en: "world", cat: "Otros sustantivos", pos: "noun" },
+    { es: "el país", en: "country", cat: "Otros sustantivos", pos: "noun" },
+    { es: "el periódico", en: "newspaper", cat: "Otros sustantivos", pos: "noun" },
+    { es: "el regalo", en: "present, gift", cat: "Otros sustantivos", pos: "noun" },
+    { es: "la revista", en: "magazine", cat: "Otros sustantivos", pos: "noun" },
+    { es: "la tarea", en: "homework", cat: "Otros sustantivos", pos: "noun" },
+    { es: "a veces", en: "sometimes, at times", cat: "¿Con qué frecuencia…?", pos: "other" },
+    { es: "casi", en: "almost", cat: "¿Con qué frecuencia…?", pos: "word" },
+    { es: "casi nunca", en: "almost never", cat: "¿Con qué frecuencia…?", pos: "other" },
+    { es: "nunca", en: "never", cat: "¿Con qué frecuencia…?", pos: "word" },
+    { es: "siempre", en: "always", cat: "¿Con qué frecuencia…?", pos: "word" },
+    { es: "una vez a la semana", en: "once a week", cat: "¿Con qué frecuencia…?", pos: "other" },
+    { es: "¿con qué frecuencia…?", en: "how often…?", cat: "¿Con qué frecuencia…?", pos: "other" },
+  ]
+};

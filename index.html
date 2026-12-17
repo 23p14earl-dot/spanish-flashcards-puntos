@@ -34,6 +34,7 @@ select{border:1px solid #5f8572;border-radius:10px;padding:11px 9px;font:inherit
 .forms[hidden]{display:none}
 .forms .tense{grid-column:1/-1;text-align:center;font-size:13px;font-weight:700;color:#446454}
 .forms .who{color:#446454;font-size:16px;align-self:center;text-align:right}
+.forms .who,.forms .form{white-space:nowrap}
 .forms .form{font-weight:700;color:#124c36}
 .study-card.has-forms{min-height:430px}
 .hint{background:#e4f0e8;color:#12503a;border:1px solid #b9d7c5;border-radius:9px;padding:9px 18px;font-size:15px;font-weight:700}
@@ -50,7 +51,7 @@ select{border:1px solid #5f8572;border-radius:10px;padding:11px 9px;font:inherit
 .credits p{margin:0}
 .visually-hidden{position:absolute!important;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden;white-space:nowrap}
 @media(max-width:520px){.controls{grid-template-columns:1fr}}
-@media(max-width:380px){main{padding:10px 9px 30px}.banner{padding:19px}.panel{padding:12px}.controls{gap:8px}.card-top{padding:16px 14px 0}.flip{padding:14px 11px}}
+@media(max-width:380px){.forms{font-size:17px;gap:5px 10px}.forms .who{font-size:14px}main{padding:10px 9px 30px}.banner{padding:19px}.panel{padding:12px}.controls{gap:8px}.card-top{padding:16px 14px 0}.flip{padding:14px 11px}}
 @media(prefers-reduced-motion:reduce){.bar{transition:none}}
 .alldecks{margin:17px 4px 0}
 .alldecks a,#problem a{color:#145a43;font-weight:700;display:inline-block;padding:10px 0}

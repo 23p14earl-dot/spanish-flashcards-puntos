@@ -28,7 +28,7 @@ window.DECKS = [
     "id": "2a",
     "label": "Capítulo 2",
     "title": "Las personas y los lugares",
-    "count": 25
+    "count": 24
   },
   {
     "id": "2b",
@@ -46,12 +46,114 @@ window.DECKS = [
     "id": "2d",
     "label": "Capítulo 2",
     "title": "¿Cuándo?, pronombres y otras palabras",
-    "count": 38
+    "count": 34
   },
   {
     "id": "2v",
     "label": "Capítulo 2",
     "title": "Los verbos",
     "count": 18
+  },
+  {
+    "id": "3a",
+    "label": "Capítulo 3",
+    "title": "La familia y las mascotas",
+    "count": 25
+  },
+  {
+    "id": "3b",
+    "label": "Capítulo 3",
+    "title": "Los adjetivos",
+    "count": 39
+  },
+  {
+    "id": "3c",
+    "label": "Capítulo 3",
+    "title": "Otros sustantivos y ¿con qué frecuencia?",
+    "count": 19
+  },
+  {
+    "id": "3d",
+    "label": "Capítulo 3",
+    "title": "Palabras adicionales",
+    "count": 21
+  },
+  {
+    "id": "3v",
+    "label": "Capítulo 3",
+    "title": "Los verbos",
+    "count": 16
+  },
+  {
+    "id": "4a",
+    "label": "Capítulo 4",
+    "title": "La ropa",
+    "count": 36
+  },
+  {
+    "id": "4b",
+    "label": "Capítulo 4",
+    "title": "De compras, los materiales y los lugares",
+    "count": 24
+  },
+  {
+    "id": "4c",
+    "label": "Capítulo 4",
+    "title": "Los colores, los adjetivos y otros sustantivos",
+    "count": 20
+  },
+  {
+    "id": "4d",
+    "label": "Capítulo 4",
+    "title": "Los números a partir del 100",
+    "count": 14
+  },
+  {
+    "id": "4e",
+    "label": "Capítulo 4",
+    "title": "Formas demostrativas y palabras adicionales",
+    "count": 20
+  },
+  {
+    "id": "4v",
+    "label": "Capítulo 4",
+    "title": "Los verbos",
+    "count": 6
+  },
+  {
+    "id": "5a",
+    "label": "Capítulo 5",
+    "title": "La casa y los muebles",
+    "count": 26
+  },
+  {
+    "id": "5b",
+    "label": "Capítulo 5",
+    "title": "Otros sustantivos, adjetivos y preposiciones",
+    "count": 23
+  },
+  {
+    "id": "5c",
+    "label": "Capítulo 5",
+    "title": "¿Qué día es hoy? y palabras adicionales",
+    "count": 24
+  },
+  {
+    "id": "5d",
+    "label": "Capítulo 5",
+    "title": "Expresiones con verbos",
+    "count": 16
+  },
+  {
+    "id": "5v",
+    "label": "Capítulo 5",
+    "title": "Los verbos",
+    "count": 18
+  },
+  {
+    "id": "5vr",
+    "label": "Capítulo 5",
+    "title": "Los verbos con pronombres reflexivos",
+    "count": 16
   }
 ];

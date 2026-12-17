@@ -1,0 +1,26 @@
+window.LESSON = {
+  label: "Capítulo 4",
+  title: "Los colores, los adjetivos y otros sustantivos",
+  cards: [
+    { es: "amarillo/a", en: "yellow", cat: "Los colores", pos: "adj" },
+    { es: "anaranjado/a", en: "orange", cat: "Los colores", pos: "adj" },
+    { es: "azul", en: "blue", cat: "Los colores", pos: "adj" },
+    { es: "blanco/a", en: "white", cat: "Los colores", pos: "adj" },
+    { es: "(de) color café", en: "brown", cat: "Los colores", pos: "adj" },
+    { es: "gris", en: "gray", cat: "Los colores", pos: "adj" },
+    { es: "morado/a", en: "purple", cat: "Los colores", pos: "adj" },
+    { es: "negro/a", en: "black", cat: "Los colores", pos: "adj" },
+    { es: "rojo/a", en: "red", cat: "Los colores", pos: "adj" },
+    { es: "rosado/a", en: "pink", cat: "Los colores", pos: "adj" },
+    { es: "verde", en: "green", cat: "Los colores", pos: "adj" },
+    { es: "barato/a", en: "inexpensive", cat: "Los adjetivos", pos: "adj" },
+    { es: "caro/a", en: "expensive", cat: "Los adjetivos", pos: "adj" },
+    { es: "cómodo/a", en: "comfortable", cat: "Los adjetivos", pos: "adj" },
+    { es: "poco/a", en: "little, few", cat: "Los adjetivos", pos: "adj" },
+    { es: "propio/a", en: "own, one's own", cat: "Los adjetivos", pos: "adj" },
+    { es: "último/a", en: "latest; last", cat: "Los adjetivos", pos: "adj" },
+    { es: "el/la chico/a", en: "guy/girl", cat: "Otros sustantivos", pos: "noun" },
+    { es: "el examen", en: "exam, test", cat: "Otros sustantivos", pos: "noun" },
+    { es: "el dólar", en: "dollar", cat: "Otros sustantivos", pos: "noun" },
+  ]
+};

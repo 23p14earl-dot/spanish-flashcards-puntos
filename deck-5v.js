@@ -1,0 +1,25 @@
+window.LESSON = {
+  label: "Capítulo 5",
+  title: "Los verbos",
+  tense: "Present tense",
+  cards: [
+    { es: "almorzar", en: "to have lunch", cat: "Los verbos", pos: "verb", forms: ["almuerzo", "almuerzas", "almuerza", "almorzamos", "almuerzan"] },
+    { es: "cerrar", en: "to close", cat: "Los verbos", pos: "verb", forms: ["cierro", "cierras", "cierra", "cerramos", "cierran"] },
+    { es: "descansar", en: "to rest", cat: "Los verbos", pos: "verb", forms: ["descanso", "descansas", "descansa", "descansamos", "descansan"] },
+    { es: "dormir", en: "to sleep", cat: "Los verbos", pos: "verb", forms: ["duermo", "duermes", "duerme", "dormimos", "duermen"] },
+    { es: "empezar", en: "to begin, start", cat: "Los verbos", pos: "verb", forms: ["empiezo", "empiezas", "empieza", "empezamos", "empiezan"] },
+    { es: "entender", en: "to understand", cat: "Los verbos", pos: "verb", forms: ["entiendo", "entiendes", "entiende", "entendemos", "entienden"] },
+    { es: "hacer", en: "to do; to make", cat: "Los verbos", pos: "verb", forms: ["hago", "haces", "hace", "hacemos", "hacen"] },
+    { es: "jugar", en: "to play (a game; a sport)", cat: "Los verbos", pos: "verb", forms: ["juego", "juegas", "juega", "jugamos", "juegan"] },
+    { es: "oír", en: "to hear; to listen to (music, the radio)", cat: "Los verbos", pos: "verb", forms: ["oigo", "oyes", "oye", "oímos", "oyen"] },
+    { es: "pedir", en: "to ask for; to order", cat: "Los verbos", pos: "verb", forms: ["pido", "pides", "pide", "pedimos", "piden"] },
+    { es: "pensar", en: "to think (about)", cat: "Los verbos", pos: "verb", forms: ["pienso", "piensas", "piensa", "pensamos", "piensan"] },
+    { es: "perder", en: "to lose; to miss (an event)", cat: "Los verbos", pos: "verb", forms: ["pierdo", "pierdes", "pierde", "perdemos", "pierden"] },
+    { es: "poner", en: "to put; to place; to turn on (an appliance)", cat: "Los verbos", pos: "verb", forms: ["pongo", "pones", "pone", "ponemos", "ponen"] },
+    { es: "salir", en: "to leave (a place); to go out", cat: "Los verbos", pos: "verb", forms: ["salgo", "sales", "sale", "salimos", "salen"] },
+    { es: "servir", en: "to serve", cat: "Los verbos", pos: "verb", forms: ["sirvo", "sirves", "sirve", "servimos", "sirven"] },
+    { es: "traer", en: "to bring", cat: "Los verbos", pos: "verb", forms: ["traigo", "traes", "trae", "traemos", "traen"] },
+    { es: "ver", en: "to see; to watch (a program, movie)", cat: "Los verbos", pos: "verb", forms: ["veo", "ves", "ve", "vemos", "ven"] },
+    { es: "volver", en: "to return (to a place)", cat: "Los verbos", pos: "verb", forms: ["vuelvo", "vuelves", "vuelve", "volvemos", "vuelven"] },
+  ]
+};

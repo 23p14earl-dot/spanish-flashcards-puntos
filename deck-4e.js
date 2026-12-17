@@ -1,0 +1,26 @@
+window.LESSON = {
+  label: "Capítulo 4",
+  title: "Formas demostrativas y palabras adicionales",
+  cards: [
+    { es: "aquel, aquella, aquellos/as", en: "that, those ([way] over there)", cat: "Las formas demostrativas", pos: "word" },
+    { es: "aquello", en: "that ([way] over there) (neuter)", cat: "Las formas demostrativas", pos: "word" },
+    { es: "ese/a, esos/as", en: "that, those", cat: "Las formas demostrativas", pos: "word" },
+    { es: "eso", en: "that (neuter)", cat: "Las formas demostrativas", pos: "word" },
+    { es: "¿adónde?", en: "where (to)?", cat: "Palabras adicionales", pos: "word" },
+    { es: "al (a + el)", en: "to the", cat: "Palabras adicionales", pos: "word" },
+    { es: "allá", en: "(way) over there", cat: "Palabras adicionales", pos: "word" },
+    { es: "allí", en: "there", cat: "Palabras adicionales", pos: "word" },
+    { es: "si", en: "if", cat: "Palabras adicionales", pos: "word" },
+    { es: "sobre", en: "about", cat: "Palabras adicionales", pos: "word" },
+    { es: "vamos", en: "let's go", cat: "Palabras adicionales", pos: "word" },
+    { es: "¿verdad?, ¿no?", en: "right, don't they (you, and so on)?", cat: "Palabras adicionales", pos: "word" },
+    { es: "tener ganas de + inf.", en: "to feel like (doing something)", cat: "Expresiones con verbos", pos: "other" },
+    { es: "tener miedo (de)", en: "to be afraid (of)", cat: "Expresiones con verbos", pos: "other" },
+    { es: "tener prisa", en: "to be in a hurry", cat: "Expresiones con verbos", pos: "other" },
+    { es: "tener que + inf.", en: "to have to (do something)", cat: "Expresiones con verbos", pos: "other" },
+    { es: "tener razón", en: "to be right", cat: "Expresiones con verbos", pos: "other" },
+    { es: "no tener razón", en: "to be wrong", cat: "Expresiones con verbos", pos: "other" },
+    { es: "tener sueño", en: "to be sleepy", cat: "Expresiones con verbos", pos: "other" },
+    { es: "ir a + inf.", en: "to be going to (do something)", cat: "Expresiones con verbos", pos: "other" },
+  ]
+};
