@@ -46,12 +46,12 @@ window.DECKS = [
     "id": "2d",
     "label": "Capítulo 2",
     "title": "¿Cuándo?, pronombres y otras palabras",
-    "count": 35
+    "count": 38
   },
   {
     "id": "2v",
     "label": "Capítulo 2",
     "title": "Los verbos",
-    "count": 20
+    "count": 18
   }
 ];
