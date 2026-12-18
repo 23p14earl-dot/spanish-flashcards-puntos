@@ -173,20 +173,20 @@ window.DECKS = [
     "type": "grammar",
     "label": "Capítulo 2",
     "title": "Los sustantivos: género y número",
-    "count": 19
+    "count": 17
   },
   {
     "id": "g2b",
     "type": "grammar",
     "label": "Capítulo 2",
     "title": "Los verbos en -ar",
-    "count": 17
+    "count": 13
   },
   {
     "id": "g2c",
     "type": "grammar",
     "label": "Capítulo 2",
     "title": "Las preguntas",
-    "count": 16
+    "count": 14
   }
 ];
