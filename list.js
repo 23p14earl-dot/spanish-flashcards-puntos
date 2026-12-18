@@ -169,6 +169,20 @@ window.DECKS = [
     "count": 16
   },
   {
+    "id": "g1a",
+    "type": "grammar",
+    "label": "Capítulo 1",
+    "title": "¿Qué hora es?",
+    "count": 15
+  },
+  {
+    "id": "g1b",
+    "type": "grammar",
+    "label": "Capítulo 1",
+    "title": "Tú o usted",
+    "count": 12
+  },
+  {
     "id": "g2a",
     "type": "grammar",
     "label": "Capítulo 2",
@@ -188,5 +202,75 @@ window.DECKS = [
     "label": "Capítulo 2",
     "title": "Las preguntas",
     "count": 14
+  },
+  {
+    "id": "g3a",
+    "type": "grammar",
+    "label": "Capítulo 3",
+    "title": "Ser y los adjetivos",
+    "count": 14
+  },
+  {
+    "id": "g3b",
+    "type": "grammar",
+    "label": "Capítulo 3",
+    "title": "Los posesivos",
+    "count": 14
+  },
+  {
+    "id": "g3c",
+    "type": "grammar",
+    "label": "Capítulo 3",
+    "title": "Los verbos en -er e -ir",
+    "count": 14
+  },
+  {
+    "id": "g4a",
+    "type": "grammar",
+    "label": "Capítulo 4",
+    "title": "Los demostrativos",
+    "count": 13
+  },
+  {
+    "id": "g4b",
+    "type": "grammar",
+    "label": "Capítulo 4",
+    "title": "Tener, venir, poder, preferir, querer",
+    "count": 14
+  },
+  {
+    "id": "g4c",
+    "type": "grammar",
+    "label": "Capítulo 4",
+    "title": "Expresiones con tener",
+    "count": 12
+  },
+  {
+    "id": "g4d",
+    "type": "grammar",
+    "label": "Capítulo 4",
+    "title": "Ir, ir a + infinitivo, al",
+    "count": 13
+  },
+  {
+    "id": "g5a",
+    "type": "grammar",
+    "label": "Capítulo 5",
+    "title": "Hacer, oír, poner, salir, traer, ver",
+    "count": 15
+  },
+  {
+    "id": "g5b",
+    "type": "grammar",
+    "label": "Capítulo 5",
+    "title": "Los verbos con cambio de raíz",
+    "count": 16
+  },
+  {
+    "id": "g5c",
+    "type": "grammar",
+    "label": "Capítulo 5",
+    "title": "Los verbos reflexivos",
+    "count": 16
   }
 ];
