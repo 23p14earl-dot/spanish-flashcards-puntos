@@ -25,6 +25,12 @@ window.DECKS = [
     "count": 20
   },
   {
+    "id": "1e",
+    "label": "Capítulo 1",
+    "title": "El alfabeto",
+    "count": 27
+  },
+  {
     "id": "2a",
     "label": "Capítulo 2",
     "title": "Las personas y los lugares",
@@ -77,6 +83,12 @@ window.DECKS = [
     "label": "Capítulo 3",
     "title": "Palabras adicionales",
     "count": 21
+  },
+  {
+    "id": "3n",
+    "label": "Capítulo 3",
+    "title": "Los números del 31 al 100",
+    "count": 16
   },
   {
     "id": "3v",
@@ -155,5 +167,26 @@ window.DECKS = [
     "label": "Capítulo 5",
     "title": "Los verbos con pronombres reflexivos",
     "count": 16
+  },
+  {
+    "id": "g2a",
+    "type": "grammar",
+    "label": "Capítulo 2",
+    "title": "Los sustantivos: género y número",
+    "count": 20
+  },
+  {
+    "id": "g2b",
+    "type": "grammar",
+    "label": "Capítulo 2",
+    "title": "Los verbos en -ar",
+    "count": 20
+  },
+  {
+    "id": "g2c",
+    "type": "grammar",
+    "label": "Capítulo 2",
+    "title": "Las preguntas",
+    "count": 17
   }
 ];
